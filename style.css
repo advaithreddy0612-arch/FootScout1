@@ -1,0 +1,162 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: #0d1117;
+    color: white;
+}
+
+nav {
+    position: fixed;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 8%;
+    background: rgba(0, 0, 0, .8);
+    z-index: 100;
+}
+
+nav ul {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+header {
+    height: 100vh;
+    background:
+        linear-gradient(rgba(0, 0, 0, .5),
+            rgba(0, 0, 0, .5)),
+        url('https://images.unsplash.com/photo-1486286701208-1d58e9338013?w=1600');
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.hero-content h1 {
+    font-size: 4rem;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 30px;
+    background: #00ff88;
+    color: black;
+    font-weight: bold;
+    border-radius: 30px;
+    text-decoration: none;
+}
+
+section {
+    padding: 100px 10%;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.coach-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+}
+
+.coach-card {
+    background: #161b22;
+    border-radius: 15px;
+    overflow: hidden;
+    transition: .3s;
+}
+
+.coach-card:hover {
+    transform: translateY(-10px);
+}
+
+.coach-card img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+
+.coach-card h3,
+.coach-card p {
+    padding: 10px;
+}
+
+.creator-container {
+    display: flex;
+    gap: 50px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 300px;
+}
+
+.form input {
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+}
+
+.form button {
+    padding: 12px;
+    background: #00ff88;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 8px;
+}
+
+.fc-card {
+    width: 300px;
+    background: linear-gradient(135deg, #caa85a, #ffe59c);
+    border-radius: 20px;
+    padding: 20px;
+    text-align: center;
+    color: black;
+    position: relative;
+    box-shadow: 0 0 30px rgba(255, 215, 0, .4);
+}
+
+.fc-card img {
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+.rating {
+    font-size: 42px;
+    font-weight: 700;
+}
+
+.position {
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+    margin-top: 20px;
+    font-weight: 600;
+}

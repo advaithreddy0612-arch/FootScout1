@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elite Football Scout</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <nav>
+        <div class="logo">⚽ Elite Scout</div>
+
+        <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#coaches">Coaches</a></li>
+            <li><a href="#creator">Card Creator</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <header>
+        <div class="hero-content">
+            <h1>Discover Football Talent</h1>
+            <p>Connecting future stars with elite coaches.</p>
+            <a href="#creator" class="btn">Create Your Card</a>
+        </div>
+    </header>
+
+    <section id="about">
+        <h2>About Us</h2>
+
+        <p>
+            Elite Scout helps young footballers showcase their abilities,
+            connect with professional coaches and build their football profile.
+        </p>
+    </section>
+
+    <section id="coaches">
+
+        <h2>Our Coaches</h2>
+
+        <div class="coach-grid">
+
+            <div class="coach-card">
+                <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?w=500" alt="">
+                <h3>Michael Smith</h3>
+                <p>UEFA Pro License Coach</p>
+            </div>
+
+            <div class="coach-card">
+                <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=500" alt="">
+                <h3>David Johnson</h3>
+                <p>Former Academy Director</p>
+            </div>
+
+            <div class="coach-card">
+                <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=500" alt="">
+                <h3>Carlos Mendes</h3>
+                <p>Professional Scout</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <section id="creator">
+
+        <h2>Create Your FC26 Card</h2>
+
+        <div class="creator-container">
+
+            <div class="form">
+
+                <input type="text" id="name" placeholder="Player Name">
+
+                <input type="text" id="position" placeholder="Position">
+
+                <input type="number" id="rating" placeholder="Overall Rating">
+
+                <input type="number" id="pace" placeholder="PAC">
+
+                <input type="number" id="shooting" placeholder="SHO">
+
+                <input type="number" id="passing" placeholder="PAS">
+
+                <input type="number" id="dribbling" placeholder="DRI">
+
+                <input type="number" id="defending" placeholder="DEF">
+
+                <input type="number" id="physical" placeholder="PHY">
+
+                <input type="file" id="playerImage">
+
+                <button onclick="generateCard()">
+                    Generate Card
+                </button>
+
+            </div>
+
+            <div class="fc-card">
+
+                <div class="rating" id="cardRating">90</div>
+
+                <div class="position" id="cardPosition">ST</div>
+
+                <img id="cardImage" src="https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=500">
+
+                <h3 id="cardName">PLAYER</h3>
+
+                <div class="stats">
+
+                    <p>PAC <span id="pac">90</span></p>
+                    <p>SHO <span id="sho">90</span></p>
+                    <p>PAS <span id="pas">90</span></p>
+                    <p>DRI <span id="dri">90</span></p>
+                    <p>DEF <span id="def">90</span></p>
+                    <p>PHY <span id="phy">90</span></p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <section id="contact">
+
+        <h2>Contact Us</h2>
+
+        <p>Email: scout@elitefootball.com</p>
+
+    </section>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
